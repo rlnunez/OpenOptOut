@@ -7,7 +7,7 @@ RUN --mount=type=cache,target=/home/node/.npm,uid=1000,gid=1000 npm ci --legacy-
 COPY --chown=node:node . .
 RUN npm run build
 
-FROM nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
+FROM nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 # Upgrade all Alpine base packages to resolve security vulnerabilities (libexpat, libuuid, etc.)
 # Install libcap to allow nginx to bind port 80 as unprivileged 'nginx' user
 # hadolint ignore=DL3018
