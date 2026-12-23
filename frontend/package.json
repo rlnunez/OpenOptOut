@@ -24,7 +24,7 @@
     "axe-core": "^4.14.0",
     "postcss": "^8.5.31",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4"
+    "vite": "^8.4.5"
   },
   "scripts": {
     "dev": "vite",
